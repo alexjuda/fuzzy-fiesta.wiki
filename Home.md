@@ -15,3 +15,12 @@ git clone git@github.com:alexjuda/fuzzy-fiesta.wiki.git
 ```
 
 ...and use it as a standard git repo.
+
+## Test 3
+
+I wonder how LaTeX is rendered by GitHub. Also, I wonder what the commit message will be!
+
+$$
+i \hbar \frac{\partial}{\partial t} \ket \psi = H \ket \psi
+$$
+
